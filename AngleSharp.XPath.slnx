@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/AngleSharp.XPath.Tests/AngleSharp.XPath.Tests.csproj" />
+  <Project Path="src/AngleSharp.XPath/AngleSharp.XPath.csproj" />
+</Solution>
